@@ -211,13 +211,13 @@ We chose a **Web App** because:
 
 ## 🎥 Demo Video
 
-(Add your 2-minute video link here)
+(https://youtu.be/LQQcbsAgjQA)
 
 ---
 
 ## 🔗 GitHub Repository
 
-(Add your repo link here)
+(https://github.com/tharun0290/AIShield-Smart-Income-Protection-for-Gig-Workers)
 
 ---
 
